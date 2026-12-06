@@ -1,0 +1,61 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "local",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/howthingswork.py",
+            "console": "integratedTerminal",
+            "args": ["local"]
+        },
+        {
+            "name": "sql",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/howthingswork.py",
+            "console": "integratedTerminal",
+            "args": ["sql", "SELECT 1"]
+        },
+        {
+            "name": "special",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/howthingswork.py",
+            "console": "integratedTerminal",
+            "args": ["special"]
+        },
+        {
+            "name": "duck",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/howthingswork.py",
+            "console": "integratedTerminal",
+            "args": ["duck", "--dubparm1", "duckduckparm1"]
+        },
+        {
+            "name": "pick at runtime",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/howthingswork.py",
+            "console": "integratedTerminal",
+            "args": "${command:pickArgs}"
+        },
+        {
+            "name": "f1: local",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/f1.py",
+            "console": "integratedTerminal",
+            "args": ["local"]
+        },
+        {
+            "name": "f1: sql",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/f1.py",
+            "console": "integratedTerminal",
+            "args": ["sql", "SHOW ALL TABLES"]
+        },
+    ]
+}
